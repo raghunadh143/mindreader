@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#eef;font-family:'Segoe UI',system-ui,sans-serif;background:radial-gradient(circle at 20% 10%,#3b136855,transparent 40%),radial-gradient(circle at 80% 70%,#06b6d433,transparent 40%),#05030f}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#8be9ff66 1px,transparent 1px);background-size:48px 48px;animation:drift 12s linear infinite}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;padding:1rem}
+a{color:#67e8f9;text-decoration:none}
+main{max-width:960px;margin:auto;padding:1rem;text-align:center;position:relative;animation:in .5s}
+h1{font-size:clamp(2rem,7vw,4rem);text-transform:uppercase;text-shadow:0 0 24px #a855f7}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;margin:1rem 0}
+.glass{display:block;padding:1.25rem;border:1px solid #a855f755;border-radius:18px;background:#ffffff0d;backdrop-filter:blur(10px);color:#eef;transition:.25s}
+a.glass:hover{transform:translateY(-6px);box-shadow:0 0 28px #a855f788}
+.glass b,.glass small{display:block;margin-top:.5rem}
+button,.btn{display:inline-block;margin:.4rem;padding:.75rem 1.3rem;border:0;border-radius:99px;background:linear-gradient(90deg,#7c3aed,#0891b2);color:#fff;font:inherit;cursor:pointer;box-shadow:0 0 14px #7c3aed88}
+button[aria-pressed=true]{outline:2px solid #67e8f9}
+input{padding:.75rem;border-radius:12px;border:1px solid #7c3aed;background:#100a24;color:#fff;font:inherit}
+ol{display:inline-block;text-align:left;line-height:2}
+.icon{font-size:2.5rem}.brain{font-size:7rem;animation:pulse 2.5s infinite}
+.scan{font-size:5rem;animation:pulse .7s infinite}.scan p{font-size:1.2rem}
+.reveal strong{display:block;font-size:4rem;margin:1rem;text-shadow:0 0 30px #22d3ee;animation:pop .6s}
+.confetti{font-size:2rem;animation:fall 1.5s}
+.nums{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:1rem 0}
+.swatch{width:56px;height:80px;border-radius:12px;display:inline-block;margin:6px}
+.piles{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+.piles button{display:flex;flex-direction:column;align-items:center;gap:4px;border-radius:14px;padding:.5rem;margin:0;background:#ffffff14}
+.card{background:#fff;color:#111;border-radius:6px;width:3rem;padding:.3rem;animation:flip .4s}.red{color:#c00}
+@keyframes pulse{50%{transform:scale(1.1);filter:drop-shadow(0 0 24px #a855f7)}}
+@keyframes pop{from{transform:scale(0)}}
+@keyframes in{from{opacity:0;transform:translateY(12px)}}
+@keyframes flip{from{transform:rotateY(90deg)}}
+@keyframes fall{from{transform:translateY(-60px);opacity:0}}
+@keyframes drift{to{background-position:48px 96px}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
